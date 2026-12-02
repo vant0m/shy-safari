@@ -8,7 +8,7 @@
 
 _Un sonomètre de classe qui récompense le calme. Criez, et les animaux se cachent._
 
-[Installer](#installer) • [Utiliser](#utiliser) • [Fonctionnement](#fonctionnement) • [Site en ligne](https://www.shysafari.com) • [Versions](CHANGELOG.md) • [English](../../README.md)
+[Installer](#installer) • [Utiliser](#utiliser) • [Fonctionnement](#fonctionnement) • [Site en ligne](https://www.shysafari.com) • [Démo](#demo) • [Versions](CHANGELOG.md) • [English](../../README.md)
 
 [![Typecheck][badge-typecheck]][ci-typecheck]
 [![Tests][badge-tests]][ci-tests]
@@ -27,6 +27,7 @@ _Un sonomètre de classe qui récompense le calme. Criez, et les animaux se cach
 <summary><kbd>Sommaire</kbd></summary>
 
 - [🚦 État](#etat)
+  - [🧪 Essayer la démo](#demo)
 - [✨ Ce que fait l'application](#presentation)
 - [📖 Contexte](#contexte)
 - [🧰 Technologies](#technologies)
@@ -44,12 +45,23 @@ _Un sonomètre de classe qui récompense le calme. Criez, et les animaux se cach
 
 ## <a name="etat"></a>🚦 État
 
-| Vérification                     | État                                                                                                                                                                                                                                                                                                 |
-| -------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Typecheck · Tests · Lint · Build | voir les badges ci-dessus (GitHub Actions, un workflow chacun)                                                                                                                                                                                                                                       |
-| Dernière version                 | **[v1.1.0](CHANGELOG.md#110--2026-11-21)** — 21/11/2026                                                                                                                                                                                                                                              |
-| En ligne                         | [www.shysafari.com](https://www.shysafari.com) (le projet d'origine)                                                                                                                                                                                                                                 |
-| Démo                             | [demo.shy-safari.vant0m.dev](https://demo.shy-safari.vant0m.dev) : la dernière version, pour les tests. Identifiant `d3m0`, mot de passe `p@$$w0rd_`. **La synchro y est désactivée** : les classes de chaque testeur restent dans son navigateur. ([ADR 0017](../adr/0017-demo-copy-basic-auth.md)) |
+| Vérification                     | État                                                                                                                                      |
+| -------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| Typecheck · Tests · Lint · Build | voir les badges ci-dessus (GitHub Actions, un workflow chacun)                                                                            |
+| Dernière version                 | **[v1.1.0](CHANGELOG.md#110--2026-11-21)** — 21/11/2026                                                                                   |
+| En ligne                         | [www.shysafari.com](https://www.shysafari.com) (le projet d'origine)                                                                      |
+| Démo                             | [demo.shy-safari.vant0m.dev](https://demo.shy-safari.vant0m.dev) : la dernière version, pour les tests ([identifiants ci-dessous](#demo)) |
+
+### <a name="demo"></a>🧪 Essayer la démo
+
+> [!TIP]
+> **[demo.shy-safari.vant0m.dev](https://demo.shy-safari.vant0m.dev)**, la dernière version
+>
+> - **Identifiant :** `d3m0`
+> - **Mot de passe :** `p@$$w0rd_`
+>
+> La synchro y est désactivée : les classes de chaque testeur restent dans son navigateur.
+> ([ADR 0017](../adr/0017-demo-copy-basic-auth.md))
 
 <div align="right">
 

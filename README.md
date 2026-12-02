@@ -8,7 +8,7 @@
 
 _A classroom noise monitor that rewards quiet. Shout, and the animals hide._
 
-[Install](#install) • [Usage](#usage) • [How it works](#how-it-works) • [Live site](https://www.shysafari.com) • [Changelog](CHANGELOG.md) • [Français](docs/fr/README.md)
+[Install](#install) • [Usage](#usage) • [How it works](#how-it-works) • [Live site](https://www.shysafari.com) • [Demo](#demo) • [Changelog](CHANGELOG.md) • [Français](docs/fr/README.md)
 
 [![Typecheck][badge-typecheck]][ci-typecheck]
 [![Tests][badge-tests]][ci-tests]
@@ -27,6 +27,7 @@ _A classroom noise monitor that rewards quiet. Shout, and the animals hide._
 <summary><kbd>Table of contents</kbd></summary>
 
 - [🚦 Status](#status)
+  - [🧪 Try the demo](#demo)
 - [✨ What it does](#what-it-does)
 - [📖 Background](#background)
 - [🧰 Tech stack](#tech-stack)
@@ -44,12 +45,23 @@ _A classroom noise monitor that rewards quiet. Shout, and the animals hide._
 
 ## <a name="status"></a>🚦 Status
 
-| Check                            | State                                                                                                                                                                                                                                                              |
-| -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Typecheck · Tests · Lint · Build | see the badges above (GitHub Actions, one workflow each)                                                                                                                                                                                                           |
-| Latest version                   | **[v1.1.0](CHANGELOG.md#110--2026-11-21)** — 2026-11-21                                                                                                                                                                                                            |
-| Live                             | [www.shysafari.com](https://www.shysafari.com) (the original project)                                                                                                                                                                                              |
-| Demo                             | [demo.shy-safari.vant0m.dev](https://demo.shy-safari.vant0m.dev): the latest release, for testing. Login `d3m0`, password `p@$$w0rd_`. **Sync is off** there: each tester's classes stay in their own browser. ([ADR 0017](docs/adr/0017-demo-copy-basic-auth.md)) |
+| Check                            | State                                                                                                                    |
+| -------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| Typecheck · Tests · Lint · Build | see the badges above (GitHub Actions, one workflow each)                                                                 |
+| Latest version                   | **[v1.1.0](CHANGELOG.md#110--2026-11-21)** — 2026-11-21                                                                  |
+| Live                             | [www.shysafari.com](https://www.shysafari.com) (the original project)                                                    |
+| Demo                             | [demo.shy-safari.vant0m.dev](https://demo.shy-safari.vant0m.dev): the latest release, for testing ([login below](#demo)) |
+
+### <a name="demo"></a>🧪 Try the demo
+
+> [!TIP]
+> **[demo.shy-safari.vant0m.dev](https://demo.shy-safari.vant0m.dev)**, the latest release
+>
+> - **Login:** `d3m0`
+> - **Password:** `p@$$w0rd_`
+>
+> Sync is off there: each tester's classes stay in their own browser.
+> ([ADR 0017](docs/adr/0017-demo-copy-basic-auth.md))
 
 <div align="right">
 
