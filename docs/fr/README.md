@@ -26,8 +26,7 @@ _Un sonomètre de classe qui récompense le calme. Criez, et les animaux se cach
 <details>
 <summary><kbd>Sommaire</kbd></summary>
 
-- [🚦 État](#etat)
-  - [🧪 Essayer la démo](#demo)
+- [🧪 Essayer la démo](#demo)
 - [✨ Ce que fait l'application](#presentation)
 - [📖 Contexte](#contexte)
 - [🧰 Technologies](#technologies)
@@ -43,12 +42,7 @@ _Un sonomètre de classe qui récompense le calme. Criez, et les animaux se cach
 
 </details>
 
-## <a name="etat"></a>🚦 État
-
-- **Dernière version :** [v1.1.0](CHANGELOG.md#110--2026-11-21), publiée le 21/11/2026 ([toutes les versions](#versions))
-- **Démo :** [demo.shy-safari.vant0m.dev](https://demo.shy-safari.vant0m.dev), toujours sur la dernière version ([identifiants ci-dessous](#demo))
-
-### <a name="demo"></a>🧪 Essayer la démo
+## <a name="demo"></a>🧪 Essayer la démo
 
 > [!TIP]
 > **[demo.shy-safari.vant0m.dev](https://demo.shy-safari.vant0m.dev)**, la dernière version

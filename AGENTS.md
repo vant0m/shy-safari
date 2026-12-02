@@ -44,8 +44,8 @@ Versions follow SemVer. For version `X.Y.Z`:
 2. In `CHANGELOG.md` and `docs/fr/CHANGELOG.md`, turn the Unreleased section
    into `## [X.Y.Z] — YYYY-MM-DD` (with a one-line summary), open a new empty
    Unreleased, and add the `[X.Y.Z]: …/compare/vPREV...vX.Y.Z` link.
-3. Update the version in `README.md` and `docs/fr/README.md`: the
-   "Latest version" line under Status and the Version history table.
+3. Add the version to the Version history table in `README.md` and
+   `docs/fr/README.md`.
 4. Commit (`chore(release): X.Y.Z`), then tag it, signed:
    `git tag -s vX.Y.Z -m "Shy Safari X.Y.Z"`.
 5. Push `main` and the tag. `.github/workflows/release.yml` then publishes

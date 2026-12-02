@@ -26,8 +26,7 @@ _A classroom noise monitor that rewards quiet. Shout, and the animals hide._
 <details>
 <summary><kbd>Table of contents</kbd></summary>
 
-- [🚦 Status](#status)
-  - [🧪 Try the demo](#demo)
+- [🧪 Try the demo](#demo)
 - [✨ What it does](#what-it-does)
 - [📖 Background](#background)
 - [🧰 Tech stack](#tech-stack)
@@ -43,12 +42,7 @@ _A classroom noise monitor that rewards quiet. Shout, and the animals hide._
 
 </details>
 
-## <a name="status"></a>🚦 Status
-
-- **Latest version:** [v1.1.0](CHANGELOG.md#110--2026-11-21), released 2026-11-21 ([all versions](#version-history))
-- **Demo:** [demo.shy-safari.vant0m.dev](https://demo.shy-safari.vant0m.dev), always on the latest version ([login below](#demo))
-
-### <a name="demo"></a>🧪 Try the demo
+## <a name="demo"></a>🧪 Try the demo
 
 > [!TIP]
 > **[demo.shy-safari.vant0m.dev](https://demo.shy-safari.vant0m.dev)**, the latest release
