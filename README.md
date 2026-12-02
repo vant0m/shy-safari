@@ -8,7 +8,7 @@
 
 _A classroom noise monitor that rewards quiet. Shout, and the animals hide._
 
-[Install](#install) • [Usage](#usage) • [How it works](#how-it-works) • [Live site](https://www.shysafari.com) • [Demo](#demo) • [Changelog](CHANGELOG.md) • [Français](docs/fr/README.md)
+[Install](#install) • [Usage](#usage) • [How it works](#how-it-works) • [Demo](#demo) • [Changelog](CHANGELOG.md) • [Français](docs/fr/README.md)
 
 [![Typecheck][badge-typecheck]][ci-typecheck]
 [![Tests][badge-tests]][ci-tests]
@@ -49,7 +49,6 @@ _A classroom noise monitor that rewards quiet. Shout, and the animals hide._
 | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
 | Typecheck · Tests · Lint · Build | see the badges above (GitHub Actions, one workflow each)                                                                 |
 | Latest version                   | **[v1.1.0](CHANGELOG.md#110--2026-11-21)** — 2026-11-21                                                                  |
-| Live                             | [www.shysafari.com](https://www.shysafari.com) (the original project)                                                    |
 | Demo                             | [demo.shy-safari.vant0m.dev](https://demo.shy-safari.vant0m.dev): the latest release, for testing ([login below](#demo)) |
 
 ### <a name="demo"></a>🧪 Try the demo

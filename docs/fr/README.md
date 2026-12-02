@@ -8,7 +8,7 @@
 
 _Un sonomètre de classe qui récompense le calme. Criez, et les animaux se cachent._
 
-[Installer](#installer) • [Utiliser](#utiliser) • [Fonctionnement](#fonctionnement) • [Site en ligne](https://www.shysafari.com) • [Démo](#demo) • [Versions](CHANGELOG.md) • [English](../../README.md)
+[Installer](#installer) • [Utiliser](#utiliser) • [Fonctionnement](#fonctionnement) • [Démo](#demo) • [Versions](CHANGELOG.md) • [English](../../README.md)
 
 [![Typecheck][badge-typecheck]][ci-typecheck]
 [![Tests][badge-tests]][ci-tests]
@@ -49,7 +49,6 @@ _Un sonomètre de classe qui récompense le calme. Criez, et les animaux se cach
 | -------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
 | Typecheck · Tests · Lint · Build | voir les badges ci-dessus (GitHub Actions, un workflow chacun)                                                                            |
 | Dernière version                 | **[v1.1.0](CHANGELOG.md#110--2026-11-21)** — 21/11/2026                                                                                   |
-| En ligne                         | [www.shysafari.com](https://www.shysafari.com) (le projet d'origine)                                                                      |
 | Démo                             | [demo.shy-safari.vant0m.dev](https://demo.shy-safari.vant0m.dev) : la dernière version, pour les tests ([identifiants ci-dessous](#demo)) |
 
 ### <a name="demo"></a>🧪 Essayer la démo
