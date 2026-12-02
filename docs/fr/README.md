@@ -45,11 +45,8 @@ _Un sonomètre de classe qui récompense le calme. Criez, et les animaux se cach
 
 ## <a name="etat"></a>🚦 État
 
-| Vérification                     | État                                                                                                                                      |
-| -------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| Typecheck · Tests · Lint · Build | voir les badges ci-dessus (GitHub Actions, un workflow chacun)                                                                            |
-| Dernière version                 | **[v1.1.0](CHANGELOG.md#110--2026-11-21)** — 21/11/2026                                                                                   |
-| Démo                             | [demo.shy-safari.vant0m.dev](https://demo.shy-safari.vant0m.dev) : la dernière version, pour les tests ([identifiants ci-dessous](#demo)) |
+- **Dernière version :** [v1.1.0](CHANGELOG.md#110--2026-11-21), publiée le 21/11/2026 ([toutes les versions](#versions))
+- **Démo :** [demo.shy-safari.vant0m.dev](https://demo.shy-safari.vant0m.dev), toujours sur la dernière version ([identifiants ci-dessous](#demo))
 
 ### <a name="demo"></a>🧪 Essayer la démo
 

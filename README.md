@@ -45,11 +45,8 @@ _A classroom noise monitor that rewards quiet. Shout, and the animals hide._
 
 ## <a name="status"></a>🚦 Status
 
-| Check                            | State                                                                                                                    |
-| -------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| Typecheck · Tests · Lint · Build | see the badges above (GitHub Actions, one workflow each)                                                                 |
-| Latest version                   | **[v1.1.0](CHANGELOG.md#110--2026-11-21)** — 2026-11-21                                                                  |
-| Demo                             | [demo.shy-safari.vant0m.dev](https://demo.shy-safari.vant0m.dev): the latest release, for testing ([login below](#demo)) |
+- **Latest version:** [v1.1.0](CHANGELOG.md#110--2026-11-21), released 2026-11-21 ([all versions](#version-history))
+- **Demo:** [demo.shy-safari.vant0m.dev](https://demo.shy-safari.vant0m.dev), always on the latest version ([login below](#demo))
 
 ### <a name="demo"></a>🧪 Try the demo
 
