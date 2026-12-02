@@ -4,8 +4,8 @@ Makes an exception to [0013](0013-access-via-cloudflare-access.md) for the
 demo copy only. Every other copy keeps Cloudflare Access.
 
 Testers needed somewhere to try the latest release without installing
-anything: `demo.shy-safari.vant0m.dev`, kept off search engines and closed to
-passers-by, with **one** login and password handed to whoever tests.
+anything: `demo.shy-safari.vant0m.dev`, kept off search engines and away
+from crawlers, with **one** login and password that every tester uses.
 
 ## Decisions
 
@@ -20,9 +20,12 @@ passers-by, with **one** login and password handed to whoever tests.
   then it hands the request to the assets, where `_redirects` and
   `_headers` still apply. Plain HTTP is sent to HTTPS before the password
   is asked for. Every answer carries `X-Robots-Tag: noindex`.
-- **The login is never in the repository.** It is two Worker secrets,
-  `DEMO_USER` and `DEMO_PASSWORD`, set once in the dashboard (or with
-  `wrangler secret put`) and kept across deploys. Without them the demo
+- **The login is published, but not configured, in the repository.** The
+  READMEs give it, so that anyone who finds the project can try the demo:
+  it keeps out crawlers and search engines, not people. What the Worker
+  checks is two Worker secrets, `DEMO_USER` and `DEMO_PASSWORD`, set once
+  in the dashboard (or with `wrangler secret put`) and kept across deploys;
+  changing the password means changing them and the READMEs. Without them the demo
   answers 503: closed, like the sync Worker without Access
   ([0015](0015-sync-through-cloudflare.md)). Both are compared after
   hashing, so the time taken gives nothing away.

@@ -15,8 +15,8 @@ All notable changes to this project are documented here. The format follows
 - A demo copy at [demo.shy-safari.vant0m.dev](https://demo.shy-safari.vant0m.dev): the
   latest release behind one shared tester login (HTTP basic auth, a small
   Worker, `wrangler.demo.jsonc`), deployed by `.github/workflows/demo.yml`
-  when a release tag is pushed. Sync is off there; the login is kept as
-  Worker secrets, never in the repository
+  when a release tag is pushed. Sync is off there; the shared login is
+  given in the README and checked against Worker secrets
   ([ADR 0017](docs/adr/0017-demo-copy-basic-auth.md)).
 
 ## [1.1.0] — 2026-11-21

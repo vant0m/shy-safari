@@ -16,8 +16,8 @@ Les changements notables du projet. Format inspiré de
   la dernière version derrière un identifiant de test partagé
   (authentification HTTP Basic, un petit Worker, `wrangler.demo.jsonc`),
   déployée par `.github/workflows/demo.yml` quand un tag de version est
-  poussé. La synchro y est désactivée ; les identifiants sont des secrets
-  du Worker, jamais dans le dépôt
+  poussé. La synchro y est désactivée ; l'identifiant partagé est donné
+  dans le README et vérifié contre des secrets du Worker
   ([ADR 0017](../adr/0017-demo-copy-basic-auth.md)).
 
 ## [1.1.0] — 2026-11-21
