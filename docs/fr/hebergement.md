@@ -219,9 +219,12 @@ Une fois, dans le tableau de bord Cloudflare (la zone, par exemple
    la démo (par exemple `demo.example.org`) ; le domaine personnalisé du
    Worker crée le sien, avec son certificat.
 2. **Workers & Pages → Overview** : copiez l'**Account ID**.
-3. **My Profile → API Tokens → Create Token** → modèle **Edit Cloudflare
-   Workers** ; ajoutez **Zone → DNS → Edit** ; Account Resources : votre
-   compte ; Zone Resources : la zone. Créez-le et copiez le token (affiché
+3. **Manage Account → Account API Tokens → Create Token → Custom token**
+   (un token de compte, dont Wrangler a besoin pour les permissions fines),
+   avec deux permissions seulement : **Account → Workers → Admin** (créer un
+   Worker demande Admin ; Editor suffit une fois qu'il existe) et **Zone →
+   Workers Routes → Edit** sur la zone (le domaine personnalisé). Laissez de
+   côté les permissions _Legacy_. Créez-le et copiez le token (affiché
    une seule fois).
 4. Sur GitHub, **Settings → Secrets and variables → Actions** : ajoutez
    `CLOUDFLARE_API_TOKEN` et `CLOUDFLARE_ACCOUNT_ID`.
