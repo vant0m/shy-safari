@@ -208,7 +208,7 @@ passe : un petit Worker les demande donc avant d'envoyer le moindre
 fichier (`worker/demo.ts`, déployé avec `wrangler.demo.jsonc`). Pas de
 synchro : les classes de chaque testeur restent dans son navigateur.
 Conception : [ADR 0017](../adr/0017-demo-copy-basic-auth.md). La démo de ce
-projet est `demo.shy.vant0m.dev` ; pour la vôtre, changez `name` et l'hôte de
+projet est `demo.shy-safari.vant0m.dev` ; pour la vôtre, changez `name` et l'hôte de
 `routes` dans `wrangler.demo.jsonc`, et `PUBLIC_SITE_URL` dans
 `.github/workflows/demo.yml`.
 

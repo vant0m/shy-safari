@@ -4,7 +4,7 @@ Makes an exception to [0013](0013-access-via-cloudflare-access.md) for the
 demo copy only. Every other copy keeps Cloudflare Access.
 
 Testers needed somewhere to try the latest release without installing
-anything: `demo.shy.vant0m.dev`, kept off search engines and closed to
+anything: `demo.shy-safari.vant0m.dev`, kept off search engines and closed to
 passers-by, with **one** login and password handed to whoever tests.
 
 ## Decisions

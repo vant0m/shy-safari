@@ -198,7 +198,7 @@ login-and-password sign-in, so a small Worker asks for it before any file
 is sent: `worker/demo.ts`, deployed with `wrangler.demo.jsonc`. There is no
 sync on it; each tester's classes stay in their browser. Design:
 [ADR 0017](adr/0017-demo-copy-basic-auth.md). This project's own demo is
-`demo.shy.vant0m.dev`; for yours, change `name` and the `routes` host in
+`demo.shy-safari.vant0m.dev`; for yours, change `name` and the `routes` host in
 `wrangler.demo.jsonc` and `PUBLIC_SITE_URL` in `.github/workflows/demo.yml`.
 
 Once, in the Cloudflare dashboard (the zone, say `example.org`, already on

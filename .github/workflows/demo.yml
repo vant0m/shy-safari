@@ -1,7 +1,7 @@
 name: Demo
 
 # Deploys the latest release to the demo copy (wrangler.demo.jsonc,
-# demo.shy.vant0m.dev), behind its shared tester login. Runs when a `v*` tag
+# demo.shy-safari.vant0m.dev), behind its shared tester login. Runs when a `v*` tag
 # is pushed; "Run workflow" deploys a given tag (or the latest one) by hand.
 # Only the latest stable tag is ever deployed: re-pushing an older tag, or a
 # pre-release such as v1.2.0-rc.1, is skipped.
@@ -64,7 +64,7 @@ jobs:
           git worktree add --detach "$site" "$TAG"
           cd "$site"
           bun install --frozen-lockfile
-          BUILD_VERSION="$VERSION" PUBLIC_SITE_URL="https://demo.shy.vant0m.dev" bun run build
+          BUILD_VERSION="$VERSION" PUBLIC_SITE_URL="https://demo.shy-safari.vant0m.dev" bun run build
           rm -rf "$GITHUB_WORKSPACE/build"
           cp -R "$site/build" "$GITHUB_WORKSPACE/build"
 
