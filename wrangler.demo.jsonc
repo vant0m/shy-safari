@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  // The demo copy at demo.shy.vantom.fr: the latest release, behind one
+  // The demo copy at demo.shy.vant0m.dev: the latest release, behind one
   // shared tester login (HTTP basic auth), with no sync. See
   // docs/adr/0017-demo-copy-basic-auth.md. .github/workflows/demo.yml
   // deploys it when a release tag is pushed.
@@ -16,7 +16,7 @@
   // second way in.
   "workers_dev": false,
   "preview_urls": false,
-  "routes": [{ "pattern": "demo.shy.vantom.fr", "custom_domain": true }],
+  "routes": [{ "pattern": "demo.shy.vant0m.dev", "custom_domain": true }],
   "assets": {
     "directory": "./build",
     "binding": "ASSETS",

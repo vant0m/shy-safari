@@ -12,7 +12,7 @@ All notable changes to this project are documented here. The format follows
 - A GitHub Release page for every version, published by
   `.github/workflows/release.yml` when a `v*` tag is pushed: the version's
   notes from this file and the built site as `shy-safari-X.Y.Z.zip`.
-- A demo copy at [demo.shy.vantom.fr](https://demo.shy.vantom.fr): the
+- A demo copy at [demo.shy.vant0m.dev](https://demo.shy.vant0m.dev): the
   latest release behind one shared tester login (HTTP basic auth, a small
   Worker, `wrangler.demo.jsonc`), deployed by `.github/workflows/demo.yml`
   when a release tag is pushed. Sync is off there; the login is kept as

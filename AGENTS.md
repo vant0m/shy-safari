@@ -53,7 +53,7 @@ Versions follow SemVer. For version `X.Y.Z`:
    Check that the Release is there; "Run workflow" on it, with the tag,
    publishes or refreshes one.
 6. `.github/workflows/demo.yml` deploys the same tag to the demo copy
-   (`demo.shy.vantom.fr`, [ADR 0017](docs/adr/0017-demo-copy-basic-auth.md)).
+   (`demo.shy.vant0m.dev`, [ADR 0017](docs/adr/0017-demo-copy-basic-auth.md)).
    Check that it ran green too.
 
 Decisions and their reasons live in `docs/adr/`; the vocabulary the code uses

@@ -44,12 +44,12 @@ _A classroom noise monitor that rewards quiet. Shout, and the animals hide._
 
 ## <a name="status"></a>🚦 Status
 
-| Check                            | State                                                                                                                                                                                                                            |
-| -------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Typecheck · Tests · Lint · Build | see the badges above (GitHub Actions, one workflow each)                                                                                                                                                                         |
-| Latest version                   | **[v1.1.0](CHANGELOG.md#110--2026-11-21)** — 2026-11-21                                                                                                                                                                          |
-| Live                             | [www.shysafari.com](https://www.shysafari.com) (the original project)                                                                                                                                                            |
-| Demo                             | [demo.shy.vantom.fr](https://demo.shy.vantom.fr): the latest release, for testing. Login on request. **Sync is off** there: each tester's classes stay in their own browser. ([ADR 0017](docs/adr/0017-demo-copy-basic-auth.md)) |
+| Check                            | State                                                                                                                                                                                                                              |
+| -------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Typecheck · Tests · Lint · Build | see the badges above (GitHub Actions, one workflow each)                                                                                                                                                                           |
+| Latest version                   | **[v1.1.0](CHANGELOG.md#110--2026-11-21)** — 2026-11-21                                                                                                                                                                            |
+| Live                             | [www.shysafari.com](https://www.shysafari.com) (the original project)                                                                                                                                                              |
+| Demo                             | [demo.shy.vant0m.dev](https://demo.shy.vant0m.dev): the latest release, for testing. Login on request. **Sync is off** there: each tester's classes stay in their own browser. ([ADR 0017](docs/adr/0017-demo-copy-basic-auth.md)) |
 
 <div align="right">
 

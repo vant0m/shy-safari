@@ -4,7 +4,7 @@ Makes an exception to [0013](0013-access-via-cloudflare-access.md) for the
 demo copy only. Every other copy keeps Cloudflare Access.
 
 Testers needed somewhere to try the latest release without installing
-anything: `demo.shy.vantom.fr`, kept off search engines and closed to
+anything: `demo.shy.vant0m.dev`, kept off search engines and closed to
 passers-by, with **one** login and password handed to whoever tests.
 
 ## Decisions
@@ -38,7 +38,7 @@ passers-by, with **one** login and password handed to whoever tests.
   no other workflow.
 - **Only the custom domain.** `workers_dev` and `preview_urls` are off. The
   Workers Custom Domain issues the certificate for the two-level host, which
-  the zone's `*.vantom.fr` certificate does not cover.
+  the zone's `*.vant0m.dev` certificate does not cover.
 
 ## Known limits
 

@@ -12,7 +12,7 @@ Les changements notables du projet. Format inspiré de
 - Une page Release GitHub pour chaque version, publiée par
   `.github/workflows/release.yml` quand un tag `v*` est poussé : les notes de
   la version tirées du CHANGELOG et le site compilé, `shy-safari-X.Y.Z.zip`.
-- Une copie de démo sur [demo.shy.vantom.fr](https://demo.shy.vantom.fr) :
+- Une copie de démo sur [demo.shy.vant0m.dev](https://demo.shy.vant0m.dev) :
   la dernière version derrière un identifiant de test partagé
   (authentification HTTP Basic, un petit Worker, `wrangler.demo.jsonc`),
   déployée par `.github/workflows/demo.yml` quand un tag de version est
