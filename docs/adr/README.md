@@ -23,3 +23,4 @@ then says so at the top.
 | 0014 | [Class statistics](0014-class-statistics.md)                                                                                                       |
 | 0015 | [Optional sync through Cloudflare](0015-sync-through-cloudflare.md)                                                                                |
 | 0016 | [The Christmas chalet, and limited-time Scenes with their whole Roster](0016-christmas-chalet.md)                                                  |
+| 0017 | [A demo copy behind one shared login, by HTTP basic auth](0017-demo-copy-basic-auth.md)                                                            |

@@ -1,0 +1,27 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // The demo copy at demo.shy.vantom.fr: the latest release, behind one
+  // shared tester login (HTTP basic auth), with no sync. See
+  // docs/adr/0017-demo-copy-basic-auth.md. .github/workflows/demo.yml
+  // deploys it when a release tag is pushed.
+  //
+  // The login and password are Worker secrets, set once and kept across
+  // deploys (dashboard → Worker → Settings → Variables and Secrets, or
+  // `bunx wrangler secret put DEMO_USER -c wrangler.demo.jsonc`, then
+  // DEMO_PASSWORD). Until both are set, every request answers 503.
+  "name": "shy-safari-demo",
+  "main": "worker/demo.ts",
+  "compatibility_date": "2026-11-01",
+  // Only the custom domain: a workers.dev address or preview URL would be a
+  // second way in.
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "demo.shy.vantom.fr", "custom_domain": true }],
+  "assets": {
+    "directory": "./build",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    // Every request runs the Worker, so no file is sent before the login.
+    "run_worker_first": true,
+  },
+}

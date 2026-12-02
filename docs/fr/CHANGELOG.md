@@ -12,6 +12,13 @@ Les changements notables du projet. Format inspiré de
 - Une page Release GitHub pour chaque version, publiée par
   `.github/workflows/release.yml` quand un tag `v*` est poussé : les notes de
   la version tirées du CHANGELOG et le site compilé, `shy-safari-X.Y.Z.zip`.
+- Une copie de démo sur [demo.shy.vantom.fr](https://demo.shy.vantom.fr) :
+  la dernière version derrière un identifiant de test partagé
+  (authentification HTTP Basic, un petit Worker, `wrangler.demo.jsonc`),
+  déployée par `.github/workflows/demo.yml` quand un tag de version est
+  poussé. La synchro y est désactivée ; les identifiants sont des secrets
+  du Worker, jamais dans le dépôt
+  ([ADR 0017](../adr/0017-demo-copy-basic-auth.md)).
 
 ## [1.1.0] — 2026-11-21
 

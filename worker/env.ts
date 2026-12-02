@@ -35,3 +35,12 @@ export interface Env {
   /** Local development only (`.dev.vars`), never set in production. */
   DEV_USER_EMAIL?: string;
 }
+
+/** The demo Worker's environment (`wrangler.demo.jsonc`). */
+export interface DemoEnv {
+  ASSETS: Fetcher;
+  /** The shared tester login: a Worker secret, never in the repository. */
+  DEMO_USER?: string;
+  /** Its password: a Worker secret, never in the repository. */
+  DEMO_PASSWORD?: string;
+}

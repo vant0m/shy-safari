@@ -13,6 +13,7 @@ Version anglaise : [../hosting.md](../hosting.md).
 - [Votre propre domaine](#votre-propre-domaine)
 - [Restreindre l'accès avec Cloudflare Access](#restreindre-laccès-avec-cloudflare-access)
 - [Synchronisation entre ordinateurs (facultative)](#synchronisation-entre-ordinateurs-facultative)
+- [Une copie de démo derrière un identifiant (facultatif)](#une-copie-de-démo-derrière-un-identifiant-facultatif)
 - [Autres hébergeurs statiques](#autres-hébergeurs-statiques)
 - [Mettre à jour et revenir en arrière](#mettre-à-jour-et-revenir-en-arrière)
 - [Dépannage](#dépannage)
@@ -197,6 +198,56 @@ statiques.
 Toute la mise en place, d'un compte Cloudflare vide jusqu'à deux ordinateurs
 synchronisés : **[deploiement-pas-a-pas.md](deploiement-pas-a-pas.md)**.
 Conception et limites : [ADR 0015](../adr/0015-sync-through-cloudflare.md).
+
+## Une copie de démo derrière un identifiant (facultatif)
+
+Une copie pour les testeurs, toujours sur la dernière version, derrière
+**un seul identifiant et mot de passe partagés** (authentification HTTP
+Basic). Cloudflare Access n'a pas de connexion par identifiant et mot de
+passe : un petit Worker les demande donc avant d'envoyer le moindre
+fichier (`worker/demo.ts`, déployé avec `wrangler.demo.jsonc`). Pas de
+synchro : les classes de chaque testeur restent dans son navigateur.
+Conception : [ADR 0017](../adr/0017-demo-copy-basic-auth.md). La démo de ce
+projet est `demo.shy.vantom.fr` ; pour la vôtre, changez `name` et l'hôte de
+`routes` dans `wrangler.demo.jsonc`, et `PUBLIC_SITE_URL` dans
+`.github/workflows/demo.yml`.
+
+Une fois, dans le tableau de bord Cloudflare (la zone, par exemple
+`example.org`, déjà sur Cloudflare) :
+
+1. **DNS → Records** : supprimez tout enregistrement existant pour l'hôte de
+   la démo (par exemple `demo.example.org`) ; le domaine personnalisé du
+   Worker crée le sien, avec son certificat.
+2. **Workers & Pages → Overview** : copiez l'**Account ID**.
+3. **My Profile → API Tokens → Create Token** → modèle **Edit Cloudflare
+   Workers** ; ajoutez **Zone → DNS → Edit** ; Account Resources : votre
+   compte ; Zone Resources : la zone. Créez-le et copiez le token (affiché
+   une seule fois).
+4. Sur GitHub, **Settings → Secrets and variables → Actions** : ajoutez
+   `CLOUDFLARE_API_TOKEN` et `CLOUDFLARE_ACCOUNT_ID`.
+5. **Actions → Demo → Run workflow** avec le dernier tag. Le Worker
+   `shy-safari-demo` apparaît ; jusqu'à l'étape suivante, il répond 503.
+6. **Workers & Pages → shy-safari-demo → Settings → Variables and Secrets** :
+   ajoutez deux variables de type **Secret**, `DEMO_USER` et
+   `DEMO_PASSWORD`, puis déployez. (Ou bien
+   `bunx wrangler secret put DEMO_USER -c wrangler.demo.jsonc`, en tapant la
+   valeur à l'invite plutôt que sur la ligne de commande, où `$` serait
+   interprété.) Ils restent en place d'un déploiement à l'autre ; reposez-les
+   pour changer le mot de passe.
+7. Vérifiez **Settings → Domains & Routes** (le domaine personnalisé y
+   figure) et **SSL/TLS → Edge Certificates** dans la zone (son certificat
+   est Active : un wildcard `*.example.org` ne couvre pas un hôte à deux
+   niveaux comme `demo.shy.example.org`).
+8. Ouvrez la démo en fenêtre privée : le navigateur demande l'identifiant.
+
+Ensuite, chaque tag de version poussé se déploie tout seul (seulement le
+dernier tag stable ; un ancien tag ou une pré-version est ignoré). Retour
+arrière depuis **Worker → Deployments**. Pour limiter les essais de mot de
+passe, l'unique règle de rate limiting du plan gratuit (**Security → WAF →
+Rate limiting rules**) peut viser l'hôte de la démo.
+
+En local : `bun run build`, puis
+`bunx wrangler dev -c wrangler.demo.jsonc --local-upstream localhost:8787 --var DEMO_USER:testeur --var DEMO_PASSWORD:secret`.
 
 ## Autres hébergeurs statiques
 

@@ -13,6 +13,7 @@ French version: [fr/hebergement.md](fr/hebergement.md).
 - [Your own domain](#your-own-domain)
 - [Restricting access with Cloudflare Access](#restricting-access-with-cloudflare-access)
 - [Sync between computers (optional)](#sync-between-computers-optional)
+- [A demo copy behind one login (optional)](#a-demo-copy-behind-one-login-optional)
 - [Other static hosts](#other-static-hosts)
 - [Updating and rolling back](#updating-and-rolling-back)
 - [Troubleshooting](#troubleshooting)
@@ -188,6 +189,52 @@ The whole setup, from an empty Cloudflare account to two computers in step,
 is in **[deploy-step-by-step.md](deploy-step-by-step.md)** (French:
 [fr/deploiement-pas-a-pas.md](fr/deploiement-pas-a-pas.md)). Design and
 limits: [ADR 0015](adr/0015-sync-through-cloudflare.md).
+
+## A demo copy behind one login (optional)
+
+A copy for testers, always on the latest release, behind **one shared
+login and password** (HTTP basic auth). Cloudflare Access has no
+login-and-password sign-in, so a small Worker asks for it before any file
+is sent: `worker/demo.ts`, deployed with `wrangler.demo.jsonc`. There is no
+sync on it; each tester's classes stay in their browser. Design:
+[ADR 0017](adr/0017-demo-copy-basic-auth.md). This project's own demo is
+`demo.shy.vantom.fr`; for yours, change `name` and the `routes` host in
+`wrangler.demo.jsonc` and `PUBLIC_SITE_URL` in `.github/workflows/demo.yml`.
+
+Once, in the Cloudflare dashboard (the zone, say `example.org`, already on
+Cloudflare):
+
+1. **DNS → Records**: delete any existing record for the demo host (say
+   `demo.example.org`); the Worker's custom domain creates its own, with its
+   certificate.
+2. **Workers & Pages → Overview**: copy the **Account ID**.
+3. **My Profile → API Tokens → Create Token → Edit Cloudflare Workers**
+   template; add **Zone → DNS → Edit**; Account Resources: your account; Zone
+   Resources: the zone. Create it and copy the token (shown only once).
+4. On GitHub, **Settings → Secrets and variables → Actions**: add
+   `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`.
+5. **Actions → Demo → Run workflow** with the latest tag. The Worker
+   `shy-safari-demo` appears; until the next step it answers 503.
+6. **Workers & Pages → shy-safari-demo → Settings → Variables and Secrets**:
+   add two **Secret** variables, `DEMO_USER` and `DEMO_PASSWORD`, and deploy.
+   (Or `bunx wrangler secret put DEMO_USER -c wrangler.demo.jsonc`, typing
+   the value at the prompt rather than on the command line, where `$` would
+   be expanded.) They are kept across deploys; set them again to change the
+   password.
+7. Check **Settings → Domains & Routes** (the custom domain is listed) and
+   the zone's **SSL/TLS → Edge Certificates** (its certificate is Active: a
+   wildcard `*.example.org` does not cover a host two levels down, such as
+   `demo.shy.example.org`).
+8. Open the demo in a private window: the browser asks for the login.
+
+From then on, every release tag pushed deploys itself (only the latest
+stable tag; an older one or a pre-release is skipped). Roll back from
+**Worker → Deployments**. To limit password guessing, the free plan's one
+rate-limiting rule (**Security → WAF → Rate limiting rules**) can be set
+on the demo host.
+
+Locally: `bun run build`, then
+`bunx wrangler dev -c wrangler.demo.jsonc --local-upstream localhost:8787 --var DEMO_USER:tester --var DEMO_PASSWORD:secret`.
 
 ## Other static hosts
 
